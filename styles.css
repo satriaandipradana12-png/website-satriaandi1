@@ -6,7 +6,7 @@ body {
     margin: 0;
     background-color: #f0f0f0;
     font-family: Arial, sans-serif;
-    background: url('logo smk.JFIF') no-repeat center 
+    background: url('logo smk.JPG') no-repeat center 
     center fixed;
     background-size: cover;
 }
@@ -61,7 +61,7 @@ body {
     margin: 0;
     padding: 0;
     font-family: Arial, sans-serif;
-    background: url('logo smk.JFIF') no-repeat center center fixed;
+    background: url('logo smk.JPG') no-repeat center center fixed;
     background-size: cover;
 }
 
@@ -268,5 +268,6 @@ body {
     }
   }
   
+
 
 
